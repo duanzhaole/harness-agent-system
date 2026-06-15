@@ -1,0 +1,13 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "chat_agent": {
+      "path": "./src/app/agents/agent.py:agent"
+    },
+    "pdf_agent": {
+      "path": "./src/app/agents/pdf_agent.py:pdf_agent"
+    }
+  },
+  "env": ".env",
+  "image_distro": "wolfi"
+}

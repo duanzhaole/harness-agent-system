@@ -1,0 +1,15 @@
+[project]
+name = "harness-agent-system"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=1.2.13",
+    "langchain-deepseek>=1.0.1",
+    "langchain-openai>=0.3.0",
+    "langgraph-cli[inmem]>=0.4.19",
+    "pymupdf4llm>=0.0.17",
+    "pypdf>=4.0.0",
+    "python-multipart>=0.0.6",
+    "langchain-community>=0.3.0",
+]
