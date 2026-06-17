@@ -12,4 +12,7 @@ dependencies = [
     "pypdf>=4.0.0",
     "python-multipart>=0.0.6",
     "langchain-community>=0.3.0",
+    "deepagents>=0.6.10",
+    "langchain-pymupdf4llm>=1.27.2",
+    "pillow>=12.2.0",
 ]
